@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/">
+        <file>pic/timg.gif</file>
+        <file>pic/check_box_11.png</file>
+        <file>pic/check_box_12.png</file>
+        <file>pic/check_box_13.png</file>
+        <file>pic/check_box_14.png</file>
+        <file>pic/check_box_21.png</file>
+        <file>pic/check_box_22.png</file>
+        <file>pic/check_box_23.png</file>
+        <file>pic/check_box_24.png</file>
+    </qresource>
+</RCC>
